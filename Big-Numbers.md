@@ -1,1 +1,0 @@
-Some of humanity's wealthiest nations are seriously deficient in covering millions of their citzens and residents with the basics of health-care system, as recommended by most physicians and the United Nations World Health Organization.
